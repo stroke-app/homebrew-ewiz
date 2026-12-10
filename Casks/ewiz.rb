@@ -1,8 +1,8 @@
 cask "ewiz" do
-  version "0.20.4"
-  sha256 "ae0be4febcd5de4d4fc010a0826c16a26af15d2c2d5ee7d51ef6a6fe5960e8f2"
+  version "0.20.5"
+  sha256 "98107dfcc1eab2fe65395437949f797a8ee8b69a5a6e77c2fccd3438f3aefb56"
 
-  url "https://github.com/stroke-app/ewiz/releases/download/v0.20.4/eWiz-0.20.4.dmg"
+  url "https://github.com/stroke-app/ewiz/releases/download/v0.20.5/eWiz-0.20.5.dmg"
   name "eWiz"
   desc "Menu bar battery saver and charge limiter for Apple Silicon Macs"
   homepage "https://ewiz.app"
